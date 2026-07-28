@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<!-- ============================================================
+     SEO META TAGS — update the placeholders for your own domain
+     before you publish (search for "yourdomain.com").
+     ============================================================ -->
+<title>Free Online Image & PDF Tools — Compress, Convert, Merge & Edit</title>
+<meta name="description" content="A free toolbox of image and PDF utilities: compress, resize, convert, merge, split and edit — all in your browser. No signup, no watermarks, nothing uploaded to a server.">
+<meta name="keywords" content="image tools, pdf tools, compress image, compress pdf, merge pdf, split pdf, convert image, image to pdf, pdf to image, online file tools">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Your Site Name">
+<link rel="canonical" href="https://www.yourdomain.com/">
+ 
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%232563eb%22/><path d=%22M7 15l3-4 2.5 3 3-4L19 15%22 stroke=%22white%22 stroke-width=%222%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+ 
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Online Image & PDF Tools — Compress, Convert, Merge & Edit">
+<meta property="og:description" content="A free toolbox of image and PDF utilities that run entirely in your browser. No signup, no watermarks.">
+<meta property="og:url" content="https://www.yourdomain.com/">
+<meta property="og:image" content="https://www.yourdomain.com/assets/og-home.jpg">
+<meta property="og:site_name" content="Your Site Name">
+ 
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Image & PDF Tools">
+<meta name="twitter:description" content="Compress, convert, merge and edit images and PDFs for free, right in your browser.">
+<meta name="twitter:image" content="https://www.yourdomain.com/assets/og-home.jpg">
+ 
+<!-- Structured data: WebSite -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Your Site Name",
+  "url": "https://www.yourdomain.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yourdomain.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+ 
+<!-- Structured data: ItemList of tools -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    { "@type": "SoftwareApplication", "position": 1, "name": "Compress Image", "applicationCategory": "MultimediaApplication", "url": "https://www.yourdomain.com/image-compressor.html" },
+    { "@type": "SoftwareApplication", "position": 2, "name": "Compress PDF", "applicationCategory": "MultimediaApplication", "url": "https://www.yourdomain.com/compress-pdf.html" },
+    { "@type": "SoftwareApplication", "position": 3, "name": "Merge PDF", "applicationCategory": "MultimediaApplication", "url": "https://www.yourdomain.com/merge-pdf.html" }
+  ]
+}
+</script>
+ 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+<!-- ============================================================
+     GOOGLE ADSENSE
+     Replace ca-pub-XXXXXXXXXXXXXXXX with your own AdSense
+     publisher ID, then uncomment this script tag.
+     ============================================================ -->
+<!--
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+ 
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f7f8fa;
+    --border:#e5e7eb;
+    --border-soft:#eef0f3;
+    --text-primary:#111827;
+    --text-muted:#6b7280;
+    --text-faint:#9ca3af;
+ 
+    --blue:#2563eb;
+    --blue-dark:#1d4ed8;
+    --blue-soft:#eaf0fe;
+ 
+    --amber:#ea580c;
+    --amber-dark:#c2410c;
+    --amber-soft:#fef1e8;
+ 
+    --green:#16a34a;
+    --radius-s:8px;
+    --radius-m:12px;
+    --radius-l:16px;
+    --font:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --shadow-sm: 0 1px 2px rgba(16,24,40,0.05);
+    --shadow-md: 0 8px 24px -8px rgba(16,24,40,0.12);
+    --shadow-lg: 0 16px 40px -12px rgba(16,24,40,0.18);
+  }
+ 
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
+  }
+ 
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text-primary);
+    font-family:var(--font);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+ 
+  a{color:var(--blue); text-decoration:none;}
+  img{max-width:100%; display:block;}
+ 
+  :focus-visible{
+    outline:2px solid var(--blue);
+    outline-offset:2px;
+    border-radius:4px;
+  }
+ 
+  .wrap{max-width:1160px; margin:0 auto; padding:0 24px;}
+ 
+  /* ---------- Header ---------- */
+  header.site-header{
+    padding:16px 0;
+    border-bottom:1px solid var(--border-soft);
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.92);
+    backdrop-filter:blur(8px);
+    z-index:30;
+  }
+  .site-header .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px;}
+  .logo{
+    display:flex; align-items:center; gap:9px;
+    font-size:1.12rem;
+    font-weight:800;
+    letter-spacing:-0.01em;
+    color:var(--text-primary);
+  }
+  .logo .mark{
+    width:28px; height:28px; border-radius:7px;
+    background:linear-gradient(135deg, var(--blue), var(--amber));
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  .site-header nav{display:flex; align-items:center; gap:26px; font-size:0.92rem;}
+  .site-header nav a{color:var(--text-muted); font-weight:500;}
+  .site-header nav a:hover{color:var(--text-primary);}
+  .nav-cta{
+    background:var(--blue);
+    color:#fff !important;
+    padding:9px 16px;
+    border-radius:var(--radius-s);
+    font-weight:600 !important;
+  }
+  .nav-cta:hover{background:var(--blue-dark); color:#fff !important;}
+ 
+  /* ---------- Ad slots ---------- */
+  .ad-slot{max-width:1160px; margin:24px auto; padding:0 24px;}
+  .ad-slot-inner{
+    border:1px dashed var(--border);
+    border-radius:var(--radius-m);
+    min-height:90px;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--text-faint);
+    font-size:0.75rem;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    background:var(--bg-soft);
+  }
+  .ad-slot-rectangle .ad-slot-inner{min-height:250px; max-width:336px; margin:0 auto;}
+  .ad-slot-inline .ad-slot-inner{min-height:110px;}
+ 
+  /* ---------- Hero ---------- */
+  .hero{padding:60px 0 32px; text-align:center; position:relative; overflow:hidden;}
+  .hero::before{
+    content:'';
+    position:absolute;
+    top:-140px; left:50%; transform:translateX(-50%);
+    width:900px; height:420px;
+    background:radial-gradient(ellipse, rgba(37,99,235,0.10), rgba(234,88,12,0.06) 55%, transparent 75%);
+    pointer-events:none;
+    z-index:0;
+  }
+  .hero .wrap{position:relative; z-index:1;}
+  .badge-pill{
+    display:inline-flex; align-items:center; gap:6px;
+    background:var(--blue-soft);
+    color:var(--blue-dark);
+    font-size:0.78rem;
+    font-weight:600;
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:20px;
+  }
+  h1{
+    font-size:clamp(2.1rem, 4.4vw, 3rem);
+    font-weight:800;
+    line-height:1.14;
+    letter-spacing:-0.02em;
+    margin:0 0 16px;
+  }
+  h1 span.blue{color:var(--blue);}
+  h1 span.amber{color:var(--amber);}
+  .hero p.lede{
+    font-size:1.08rem;
+    color:var(--text-muted);
+    max-width:56ch;
+    margin:0 auto 32px;
+  }
+ 
+  .search-box{
+    max-width:560px;
+    margin:0 auto;
+    position:relative;
+  }
+  .search-box input{
+    width:100%;
+    padding:15px 18px 15px 46px;
+    border-radius:999px;
+    border:1.5px solid var(--border);
+    background:#fff;
+    font-family:var(--font);
+    font-size:0.98rem;
+    box-shadow:var(--shadow-md);
+  }
+  .search-box input:focus{border-color:var(--blue);}
+  .search-box svg{
+    position:absolute; left:18px; top:50%; transform:translateY(-50%);
+    color:var(--text-faint);
+    pointer-events:none;
+  }
+ 
+  .hero-tags{
+    display:flex; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:20px;
+  }
+  .hero-tag{
+    font-size:0.8rem; color:var(--text-muted);
+    background:var(--bg-soft);
+    border:1px solid var(--border-soft);
+    padding:5px 12px;
+    border-radius:999px;
+    cursor:pointer;
+  }
+  .hero-tag:hover{border-color:var(--blue); color:var(--blue);}
+ 
+  /* ---------- Category tabs ---------- */
+  .category-tabs{
+    display:flex; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin:44px 0 28px;
+  }
+  .cat-btn{
+    display:flex; align-items:center; gap:8px;
+    font-size:0.88rem;
+    font-weight:600;
+    background:#fff;
+    border:1.5px solid var(--border);
+    color:var(--text-muted);
+    padding:9px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  .cat-btn:hover{border-color:var(--blue); color:var(--blue);}
+  .cat-btn.active{background:var(--text-primary); border-color:var(--text-primary); color:#fff;}
+  .cat-btn .count{
+    background:rgba(255,255,255,0.15);
+    border-radius:999px;
+    font-size:0.72rem;
+    padding:1px 7px;
+  }
+  .cat-btn:not(.active) .count{background:var(--bg-soft); color:var(--text-faint);}
+ 
+  /* ---------- Tools section ---------- */
+  .tools-section{padding:8px 0 56px;}
+  .section-heading{
+    display:flex; align-items:baseline; justify-content:space-between;
+    margin:40px 0 18px;
+  }
+  .section-heading h2{font-size:1.3rem; font-weight:800; margin:0; letter-spacing:-0.01em;}
+  .section-heading .tag{
+    font-size:0.78rem; font-weight:700;
+    padding:4px 10px; border-radius:999px;
+  }
+  .tag-image{background:var(--blue-soft); color:var(--blue-dark);}
+  .tag-pdf{background:var(--amber-soft); color:var(--amber-dark);}
+ 
+  .tool-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:16px;
+  }
+  .tool-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:var(--radius-m);
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    position:relative;
+  }
+  .tool-card:hover{
+    transform:translateY(-3px);
+    box-shadow:var(--shadow-lg);
+    border-color:transparent;
+  }
+  .tool-icon{
+    width:42px; height:42px;
+    border-radius:10px;
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  .tool-icon.image-icon{background:var(--blue-soft); color:var(--blue);}
+  .tool-icon.pdf-icon{background:var(--amber-soft); color:var(--amber);}
+  .tool-card h3{font-size:0.98rem; margin:0; font-weight:700;}
+  .tool-card p{font-size:0.83rem; color:var(--text-muted); margin:0; line-height:1.5; flex-grow:1;}
+  .tool-card .go{
+    font-size:0.82rem; font-weight:600; color:var(--blue);
+    display:flex; align-items:center; gap:5px;
+  }
+  .tool-card .go svg{transition:transform .15s ease;}
+  .tool-card:hover .go svg{transform:translateX(3px);}
+  .soon-badge{
+    position:absolute; top:14px; right:14px;
+    font-size:0.66rem; font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+    background:var(--bg-soft);
+    color:var(--text-faint);
+    padding:3px 8px;
+    border-radius:999px;
+  }
+  .tool-card.disabled{cursor:default;}
+  .tool-card.disabled .go{color:var(--text-faint);}
+  .tool-card.disabled:hover{transform:none; box-shadow:none; border-color:var(--border);}
+ 
+  .no-results{
+    display:none;
+    text-align:center;
+    padding:60px 20px;
+    color:var(--text-muted);
+  }
+  .no-results.show{display:block;}
+ 
+  /* ---------- Why us ---------- */
+  .info-section{padding:48px 0;}
+  .info-section h2.center{
+    font-size:1.7rem; font-weight:800; letter-spacing:-0.01em;
+    margin:0 0 10px; text-align:center;
+  }
+  .info-section > .wrap > p.section-sub{
+    color:var(--text-muted); max-width:56ch; margin:0 auto 32px; text-align:center;
+  }
+  .feature-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+  }
+  .feature-card{
+    background:var(--bg-soft);
+    border:1px solid var(--border-soft);
+    border-radius:var(--radius-m);
+    padding:24px;
+  }
+  .feature-card .icon{
+    width:38px; height:38px; border-radius:9px;
+    background:var(--blue-soft);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:14px; color:var(--blue);
+  }
+  .feature-card h3{font-size:1rem; margin:0 0 8px;}
+  .feature-card p{font-size:0.87rem; color:var(--text-muted); margin:0; line-height:1.6;}
+ 
+  footer.site-footer{
+    border-top:1px solid var(--border-soft);
+    padding:32px 0;
+    color:var(--text-muted);
+    font-size:0.82rem;
+  }
+  footer.site-footer .wrap{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+  }
+  footer.site-footer a{color:var(--text-muted); margin-left:16px;}
+  footer.site-footer a:hover{color:var(--blue);}
+ 
+  /* ---------- Responsive ---------- */
+  @media (max-width: 980px){
+    .tool-grid{grid-template-columns:repeat(3, 1fr);}
+  }
+  @media (max-width: 760px){
+    .tool-grid{grid-template-columns:repeat(2, 1fr);}
+    .feature-grid{grid-template-columns:1fr;}
+    .site-header nav a:not(.nav-cta){display:none;}
+  }
+  @media (max-width: 520px){
+    .hero{padding:40px 0 20px;}
+    h1{font-size:1.85rem;}
+    .tool-grid{grid-template-columns:1fr;}
+    .category-tabs{justify-content:flex-start; overflow-x:auto; flex-wrap:nowrap; padding-bottom:4px; margin-left:-24px; margin-right:-24px; padding-left:24px; padding-right:24px;}
+    .cat-btn{flex-shrink:0;}
+  }
+</style>
+</head>
+<body>
+ 
+<header class="site-header">
+  <div class="wrap">
+    <a href="#" class="logo">
+      <span class="mark">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"><path d="M7 15l3-4 2.5 3 3-4L19 15" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      ToolStack
+    </a>
+    <nav>
+      <a href="#image-tools">Image Tools</a>
+      <a href="#pdf-tools">PDF Tools</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#tools" class="nav-cta">Browse Tools</a>
+    </nav>
+  </div>
+</header>
+ 
+<!-- AD SLOT: Leaderboard, below header -->
+<div class="ad-slot ad-slot-leaderboard">
+  <div class="ad-slot-inner">
+    <!--
+      Google AdSense unit — replace data-ad-client and data-ad-slot with your own,
+      then delete the surrounding comment tags to go live.
+ 
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="1111111111"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    Advertisement — 728×90
+  </div>
+</div>
+ 
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="badge-pill">100% free · works in your browser</span>
+      <h1>Every <span class="blue">image</span> and <span class="amber">PDF</span> tool you need, in one place</h1>
+      <p class="lede">Compress, convert, merge, split and edit your files in seconds. No installs, no signups, and nothing ever leaves your device.</p>
+ 
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3" stroke-linecap="round"/></svg>
+        <input type="text" id="toolSearch" placeholder="Search for a tool — e.g. “compress”, “merge”, “convert”…" aria-label="Search tools">
+      </div>
+ 
+      <div class="hero-tags">
+        <span class="hero-tag" data-fill="compress">Compress Image</span>
+        <span class="hero-tag" data-fill="merge">Merge PDF</span>
+        <span class="hero-tag" data-fill="convert">Convert Image</span>
+        <span class="hero-tag" data-fill="split">Split PDF</span>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="tools-section" id="tools">
+    <div class="wrap">
+ 
+      <div class="category-tabs" id="categoryTabs">
+        <button class="cat-btn active" data-filter="all">All tools <span class="count">16</span></button>
+        <button class="cat-btn" data-filter="image">Image tools <span class="count">8</span></button>
+        <button class="cat-btn" data-filter="pdf">PDF tools <span class="count">8</span></button>
+      </div>
+ 
+      <!-- ============ IMAGE TOOLS ============ -->
+      <div class="section-heading" id="image-tools">
+        <h2>Image Tools</h2>
+        <span class="tag tag-image">8 tools</span>
+      </div>
+      <div class="tool-grid" id="imageGrid">
+ 
+        <a class="tool-card" data-name="compress image reduce file size" data-cat="image" href="tools\Image\Press.html">
+         <a class="tool-card" data-name="compress image reduce file size" data-cat="image" href="tools\Image\Press.html">
+  <div class="tool-icon image-icon">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v4a1 1 0 0 1-1 1H3M21 8h-4a1 1 0 0 1-1-1V3M3 16h4a1 1 0 0 1 1 1v4M16 21v-4a1 1 0 0 1 1-1h4"/></svg>
+  </div>
+  <h3>Compress Image</h3>
+  <p>Shrink JPG, PNG and WebP files while keeping visual quality.</p>
+  <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+</a>
+ 
+        <a class="tool-card disabled" data-name="resize image change dimensions" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </div>
+          <h3>Resize Image</h3>
+          <p>Set exact pixel dimensions or scale by percentage.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="convert image format jpg png webp" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+          </div>
+          <h3>Convert Image Format</h3>
+          <p>Switch between JPG, PNG, WebP and more in one click.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="crop image aspect ratio" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/></svg>
+          </div>
+          <h3>Crop Image</h3>
+          <p>Trim to an exact area or a standard aspect ratio.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="image to pdf convert photos" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8M8 16h5"/></svg>
+          </div>
+          <h3>Image to PDF</h3>
+          <p>Combine one or more photos into a single PDF file.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="rotate flip image orientation" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.65 4.36A9 9 0 0 0 20.5 15"/></svg>
+          </div>
+          <h3>Rotate &amp; Flip Image</h3>
+          <p>Fix sideways or upside-down photos in a click.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="add watermark image logo text" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>Add Watermark</h3>
+          <p>Stamp a text or logo watermark across your images.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="passport photo maker id size" data-cat="image" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon image-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 18c0-2.5 2.2-4 5-4s5 1.5 5 4"/></svg>
+          </div>
+          <h3>Passport Photo Maker</h3>
+          <p>Create correctly sized ID and passport photos.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+      </div>
+ 
+      <!-- AD SLOT: in-content rectangle between categories -->
+      <div class="ad-slot ad-slot-rectangle">
+        <div class="ad-slot-inner">
+          <!--
+            <ins class="adsbygoogle"
+                 style="display:inline-block;width:300px;height:250px"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                 data-ad-slot="2222222222"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+          -->
+          Advertisement — 300×250
+        </div>
+      </div>
+ 
+      <!-- ============ PDF TOOLS ============ -->
+      <div class="section-heading" id="pdf-tools">
+        <h2>PDF Tools</h2>
+        <span class="tag tag-pdf">8 tools</span>
+      </div>
+      <div class="tool-grid" id="pdfGrid">
+ 
+        <a class="tool-card disabled" data-name="compress pdf reduce file size" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v4a1 1 0 0 1-1 1H3M21 8h-4a1 1 0 0 1-1-1V3M3 16h4a1 1 0 0 1 1 1v4M16 21v-4a1 1 0 0 1 1-1h4"/></svg>
+          </div>
+          <h3>Compress PDF</h3>
+          <p>Reduce PDF file size for faster sharing and uploads.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="merge pdf combine files" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><path d="M11 7h4a2 2 0 0 1 2 2v4"/></svg>
+          </div>
+          <h3>Merge PDF</h3>
+          <p>Combine multiple PDF files into a single document.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="split pdf extract pages" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/></svg>
+          </div>
+          <h3>Split PDF</h3>
+          <p>Pull specific pages out into their own PDF files.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="pdf to image jpg png convert" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="14" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="M21 13l-5-4-6 6"/></svg>
+          </div>
+          <h3>PDF to Image</h3>
+          <p>Export PDF pages as JPG or PNG images.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="jpg to pdf photos convert" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8M8 16h5"/></svg>
+          </div>
+          <h3>JPG to PDF</h3>
+          <p>Turn one or more photos into a shareable PDF.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="pdf to word editable document" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
+          </div>
+          <h3>PDF to Word</h3>
+          <p>Convert a PDF into an editable Word document.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="rotate pdf pages orientation" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.65 4.36A9 9 0 0 0 20.5 15"/></svg>
+          </div>
+          <h3>Rotate PDF</h3>
+          <p>Fix sideways pages before printing or sharing.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+        <a class="tool-card disabled" data-name="unlock pdf remove password" data-cat="pdf" href="#">
+          <span class="soon-badge">Coming soon</span>
+          <div class="tool-icon pdf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+          </div>
+          <h3>Unlock PDF</h3>
+          <p>Remove a password from a PDF you own the rights to.</p>
+          <span class="go">Open tool <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+ 
+      </div>
+ 
+      <div class="no-results" id="noResults">No tools match your search. Try a different keyword.</div>
+ 
+    </div>
+  </section>
+ 
+  <!-- AD SLOT: inline banner before features -->
+  <div class="ad-slot ad-slot-inline">
+    <div class="ad-slot-inner">
+      <!--
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="3333333333"
+             data-ad-format="horizontal"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      Advertisement — responsive banner
+    </div>
+  </div>
+ 
+  <section class="info-section" id="why-us">
+    <div class="wrap">
+      <h2 class="center">Why people use ToolStack</h2>
+      <p class="section-sub">Every tool is built to be fast, private and free — no matter which one you pick.</p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Processed on your device</h3>
+          <p>Files are handled locally in your browser wherever possible. Nothing is stored on our servers.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>No waiting, no signup</h3>
+          <p>Jump straight into any tool. There's no account to create and no queue to wait in.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Always free to use</h3>
+          <p>Every tool in this library is free, with no hidden limits on file count for personal use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- AD SLOT: bottom, before footer -->
+  <div class="ad-slot ad-slot-leaderboard">
+    <div class="ad-slot-inner">
+      <!--
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="4444444444"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      Advertisement — 728×90
+    </div>
+  </div>
+</main>
+ 
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year"></span> ToolStack. Built for speed and privacy.</span>
+    <span>
+      <a href="#image-tools">Image Tools</a>
+      <a href="#pdf-tools">PDF Tools</a>
+      <a href="#why-us">Why Us</a>
+    </span>
+  </div>
+</footer>
+ 
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+ 
+const searchInput = document.getElementById('toolSearch');
+const categoryTabs = document.getElementById('categoryTabs');
+const allCards = Array.from(document.querySelectorAll('.tool-card'));
+const noResults = document.getElementById('noResults');
+const heroTags = document.querySelectorAll('.hero-tag');
+ 
+let activeCategory = 'all';
+ 
+function applyFilters(){
+  const query = searchInput.value.trim().toLowerCase();
+  let visibleCount = 0;
+ 
+  allCards.forEach(card => {
+    const matchesCategory = activeCategory === 'all' || card.dataset.cat === activeCategory;
+    const matchesQuery = !query || card.dataset.name.includes(query);
+    const visible = matchesCategory && matchesQuery;
+    card.style.display = visible ? '' : 'none';
+    if (visible) visibleCount++;
+  });
+ 
+  // Hide section headings for categories with zero visible results
+  document.getElementById('image-tools').style.display =
+    (activeCategory === 'pdf') ? 'none' : 'flex';
+  document.getElementById('imageGrid').style.display =
+    (activeCategory === 'pdf') ? 'none' : 'grid';
+  document.getElementById('pdf-tools').style.display =
+    (activeCategory === 'image') ? 'none' : 'flex';
+  document.getElementById('pdfGrid').style.display =
+    (activeCategory === 'image') ? 'none' : 'grid';
+ 
+  noResults.classList.toggle('show', visibleCount === 0);
+}
+ 
+searchInput.addEventListener('input', applyFilters);
+ 
+categoryTabs.addEventListener('click', e => {
+  const btn = e.target.closest('.cat-btn');
+  if (!btn) return;
+  categoryTabs.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeCategory = btn.dataset.filter;
+  applyFilters();
+});
+ 
+heroTags.forEach(tag => {
+  tag.addEventListener('click', () => {
+    searchInput.value = tag.textContent;
+    applyFilters();
+    document.getElementById('tools').scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+ 
+</body>
+</html>
